@@ -1,7 +1,7 @@
 ### Scope
 You are working from home and want to open a jupyter session on a machine at IGMK. Normally you should first ssh to the machine, launch a jupyter session without browser; create a ssh tunnel on a separate terminal; open a web browser and connect to jupyter through the tunnel.
 
-... boring
+... boring, better to have a program that does all of that in 1 line
 
 ### Dependencies
 #### On the host machine
