@@ -1,8 +1,15 @@
+### Scope
 Especially those working constantly on certain HPC platforms, you know that every N weeks you need to update your ssh key pairs.
 
 This script generates a public-private key pair (with the ed25519 protocol) with a name label and it moves the key pair to the .ssh folder where previously owned pairs with the same name are overwritten. Finally, it also prints the public part of the key so you can easily copy it for upload to the platform portal.
 
-Here is what I do every 6 weeks on my computers
+### Dependecies
+The only dependency of the script is the ssh-keygen program which comes bundled with OpenSSH. It is unlikely that you need to do that, but just in case: you can install it with
+
+    sudo apt install openssh-client
+
+### Usage
+Here is what I do every 6 weeks on my computers. I do it for DKRZ, hence the name of the key, but you can put any name there
 
     genkey dkrz
 
